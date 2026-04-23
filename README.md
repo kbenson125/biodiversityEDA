@@ -35,9 +35,7 @@ Result: The calculated p-value was 0.6876.
 
 Conclusion: Since p>0.05, we fail to reject the null hypothesis. There is no statistically significant difference in the protection rates of Mammals and Birds in this dataset.
 
-3. Park Sightings & Sampling Bias:
-4. 
-Analysis of observations revealed that Yellowstone National Park has nearly triple the observations of Great Smoky Mountains National Park.
+3. Park Sightings & Sampling Bias: Analysis of observations revealed that Yellowstone National Park has nearly triple the observations of Great Smoky Mountains National Park.
 Insight: This likely points to a "sampling bias"—Yellowstone’s size and higher visitor traffic lead to more recorded sightings, rather than necessarily meaning it has higher biodiversity density.
 
 Data Pipeline Steps:
@@ -49,7 +47,7 @@ Visualization: Developed heatmaps to visualize the density of species categories
 
 How to Run This Project:
 
-Clone the repository: git clone https://github.com/[Your-Username]/biodiversity-project.git
+Clone the repository: git clone https://github.com/kbenson125/biodiversity-project.git
 Install dependencies: pip install -r requirements.txt
 Open the Jupyter Notebook: jupyter notebook 01_national_park_analysis.ipynb
 
